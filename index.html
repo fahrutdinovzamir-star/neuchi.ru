@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>НЕУЧИ.РУ — НЕобразовательная платформа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h1>💀 НЕУЧИ.РУ</h1>
+  <div class="balance">💰 <span id="coinBalance">250</span></div>
+</header>
+
+<section class="beast-banner">
+  <div>
+    <h2>MRBEAST ПОДПИСКА</h2>
+    <p>До грандиозного события:</p>
+    <h1 id="timer">10:00</h1>
+    <p>💣 ДО ВЗРЫВА (ШУТКА!)</p>
+  </div>
+</section>
+
+<main>
+  <section class="welcome">
+    <h2>Привет, Гриша! 👋</h2>
+    <p>Готов снова ничего не понять?</p>
+    <label for="gradeSelect">Твой класс:</label>
+    <select id="gradeSelect">
+      <option value="1">1 класс</option>
+      <option value="2">2 класс</option>
+      <option value="3">3 класс</option>
+      <option value="4">4 класс</option>
+      <option value="5" selected>5 класс</option>
+      <option value="6">6 класс</option>
+      <option value="7">7 класс</option>
+      <option value="8">8 класс</option>
+      <option value="9">9 класс</option>
+      <option value="10">10 класс</option>
+      <option value="11">11 класс</option>
+    </select>
+  </section>
+
+  <nav class="navigation">
+    <button onclick="goHome()">🏠 Главная</button>
+    <button onclick="showExtra('Игры')">🎮 Игры</button>
+    <button onclick="showExtra('Достижения')">🏆 Достижения</button>
+    <button onclick="showExtra('Магазин')">🛒 Магазин</button>
+    <button onclick="showExtra('Комната Гриши')">🚪 Комната Гриши</button>
+  </nav>
+
+  <section id="home">
+    <h2>📚 Твои предметы</h2>
+    <div id="subjects" class="subjects"></div>
+  </section>
+
+  <section id="lessons" hidden>
+    <button onclick="goHome()">← Назад</button>
+    <h2 id="subjectTitle"></h2>
+    <div id="lessonList"></div>
+  </section>
+
+  <section id="lessonPage" hidden>
+    <button onclick="goLessons()">← К урокам</button>
+    <h2 id="lessonTitle"></h2>
+    <div id="lessonContent"></div>
+  </section>
+
+  <section id="extraPage" hidden>
+    <button onclick="goHome()">← На главную</button>
+    <h2 id="extraTitle"></h2>
+    <div id="extraContent"></div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
