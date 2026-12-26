@@ -1,0 +1,174 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f6fb;
+  color: #26344a;
+  font-family: Arial, sans-serif;
+}
+
+.topbar {
+  background: white;
+  padding: 14px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px #00000012;
+}
+
+.topbar h1 {
+  color: #477be8;
+  margin: 0;
+  font-size: 25px;
+}
+
+.balance {
+  background: #fff3cc;
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.beast-banner {
+  margin: 20px auto;
+  width: 92%;
+  max-width: 1100px;
+  min-height: 180px;
+  padding: 22px;
+  border-radius: 20px;
+  color: white;
+  background: linear-gradient(120deg, #292d66, #a43e85);
+  display: flex;
+  align-items: center;
+}
+
+.beast-banner h1 {
+  font-size: 38px;
+  margin: 8px 0;
+  color: #ffe36e;
+}
+
+main {
+  width: 92%;
+  max-width: 1100px;
+  margin: 25px auto;
+}
+
+.welcome {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px #0000000c;
+}
+
+.welcome h2 {
+  margin-top: 0;
+  color: #315eb9;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #ccd5e5;
+  border-radius: 9px;
+  background: white;
+  margin: 8px;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  border-radius: 11px;
+  padding: 12px 17px;
+  background: #477be8;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #315fc2;
+}
+
+.subjects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.subject {
+  background: white;
+  padding: 20px;
+  border-radius: 17px;
+  box-shadow: 0 3px 12px #0000000c;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.subject:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px #00000018;
+}
+
+.subject .emoji {
+  font-size: 35px;
+}
+
+.subject h3 {
+  color: #315eb9;
+}
+
+#lessons,
+#lessonPage,
+#extraPage {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  margin-top: 20px;
+}
+
+.lesson-item {
+  padding: 15px;
+  border-bottom: 1px solid #e8edf5;
+  cursor: pointer;
+}
+
+.lesson-item:hover {
+  background: #f0f5ff;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 600px) {
+  .topbar h1 {
+    font-size: 21px;
+  }
+
+  .beast-banner {
+    min-height: 150px;
+  }
+
+  .navigation button {
+    flex: 1 1 42%;
+  }
+
+  .subjects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .subject {
+    padding: 14px;
+  }
+}
